@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whisper Realtime – Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #fafaf8;
+            --text: #1a1a1a;
+            --muted: #6b6b6b;
+            --accent: #2d6a4f;
+            --accent-light: #e9f5ef;
+            --border: #e0e0dc;
+            --card-bg: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: DM Sans, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        main {
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 80px 24px 60px;
+            flex: 1;
+        }
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            background: var(--accent);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 32px;
+            box-shadow: 0 2px 12px rgba(45, 106, 79, 0.15);
+        }
+        .app-icon svg { width: 36px; height: 36px; fill: white; }
+        h1 {
+            font-family: Source Serif 4, serif;
+            font-weight: 600;
+            font-size: 2rem;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+        }
+        .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 48px; }
+        h2 {
+            font-family: Source Serif 4, serif;
+            font-weight: 600;
+            font-size: 1.25rem;
+            margin-bottom: 16px;
+            margin-top: 48px;
+        }
+        p { margin-bottom: 16px; color: var(--text); }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent-light);
+            transition: border-color 0.2s;
+        }
+        a:hover { border-bottom-color: var(--accent); }
+        .contact-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 28px 32px;
+            margin-top: 32px;
+        }
+        .contact-card p { margin-bottom: 8px; }
+        .contact-card p:last-child { margin-bottom: 0; }
+        .label {
+            color: var(--muted);
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            margin-bottom: 4px;
+        }
+        .faq { margin-top: 32px; }
+        .faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+        .faq-item:first-child { border-top: 1px solid var(--border); }
+        .faq-item h3 { font-family: DM Sans, sans-serif; font-weight: 500; font-size: 1rem; margin-bottom: 8px; }
+        .faq-item p { color: var(--muted); font-size: 0.95rem; margin-bottom: 0; }
+        footer {
+            text-align: center;
+            padding: 32px 24px;
+            color: var(--muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+        }
+        @media (max-width: 480px) {
+            main { padding: 48px 20px 40px; }
+            h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="app-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3Zm-1 14.93A5 5 0 0 1 7 11H5a7 7 0 0 0 6 6.93V21h-2v2h6v-2h-2v-3.07A7 7 0 0 0 19 11h-2a5 5 0 0 1-6 4.93Z"/></svg>
+        </div>
+        <h1>Whisper Realtime</h1>
+        <p class="subtitle">Local real-time transcription for your Mac.</p>
+        <h2>Support</h2>
+        <p>If you have questions, found a bug, or want to suggest a feature, feel free to reach out. I typically respond within a few days.</p>
+        <div class="contact-card">
+            <p class="label">Email</p>
+            <p><a href="mailto:michael.feinermann@tu-dortmund.de">michael.feinermann@tu-dortmund.de</a></p>
+        </div>
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+            <div class="faq-item">
+                <h3>Which Macs are supported?</h3>
+                <p>Whisper Realtime requires a Mac with Apple Silicon (M1 or later). Intel Macs are not supported.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Does the app need an internet connection?</h3>
+                <p>No. All transcription happens locally on your device. No audio data is sent anywhere.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Which languages are supported?</h3>
+                <p>The app uses Whisper large-v3, which supports transcription in 100 languages. The interface is available in English and German.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Why is system audio not being captured?</h3>
+                <p>Make sure you have granted screen recording permission in System Settings. If it still does not work, fully quit the app and relaunch it so macOS can refresh the permission state.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Is my audio data stored or transmitted?</h3>
+                <p>No. Everything stays on your Mac. The app does not connect to any external server for transcription.</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        &copy; 2026 Michael Feinermann
+    </footer>
+</body>
+</html>
